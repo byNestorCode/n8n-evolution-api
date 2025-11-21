@@ -1,2 +1,4 @@
 .env
 *.txt
+/evolution-api/evolution_instances/
+/evolution-api/postgres_data/
